@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://jixiaoyong.github.io/RightPlus-App/sitemap.xml

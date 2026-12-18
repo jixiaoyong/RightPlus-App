@@ -1,0 +1,28 @@
+# Right+ (RightPlus)
+
+> RightPlus is a free Finder context menu extension for macOS 15.0+. It adds common actions to Finder's right-click menu: create new files, open items with chosen apps, copy paths and filenames, and open Terminal in the current folder. Native Swift, zero telemetry, fully offline.
+
+RightPlus（Right+）是一款免费的 macOS 访达右键菜单扩展，支持 macOS 15.0+。纯 Swift 原生，零遥测，完全离线。
+
+## Features
+
+- Create common files from the right-click menu: Markdown, Word, Excel, PowerPoint, plain text, Shell, Python and more; custom templates; duplicate names are auto-incremented instead of overwritten.
+- Pin frequently used apps (e.g. VS Code, Sublime Text, Typora) to the menu; the "Open With" list only shows apps that can open the current item.
+- Copy the full POSIX path or filename of selected items; multiple selections are copied one per line.
+- Open the selected item's folder in Terminal or iTerm2.
+- Builds for both Apple Silicon and Intel; menu data is cached and preheated asynchronously.
+- No network access, no analytics; settings stay on the local Mac.
+
+## Install
+
+1. Download the zip for your architecture (Apple Silicon or Intel) from GitHub Releases.
+2. Unzip and move RightPlus.app to /Applications.
+3. Run once in Terminal: `xattr -cr /Applications/RightPlus.app` (the app is not notarized by Apple).
+4. Launch Right+, then enable it in System Settings → Privacy & Security → Extensions → Finder Extensions. If the menu does not appear, run `killall Finder`.
+
+## Links
+
+- [Website](https://jixiaoyong.github.io/RightPlus-App/): product page (Chinese; English at `?lang=en`)
+- [Releases](https://github.com/jixiaoyong/RightPlus-App/releases): downloads
+- [GitHub](https://github.com/jixiaoyong/RightPlus-App): releases, README and issues
+- [Issues](https://github.com/jixiaoyong/RightPlus-App/issues): bug reports and feature requests

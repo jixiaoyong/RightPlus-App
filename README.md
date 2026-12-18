@@ -14,10 +14,8 @@
 
 <p align="center">
   <a href="https://github.com/jixiaoyong/RightPlus-App/releases/latest"><img src="https://img.shields.io/github/v/release/jixiaoyong/RightPlus-App?color=blue&label=Latest%20Release" alt="Latest Release"></a>
-  <img src="https://img.shields.io/badge/Platform-macOS%2014.0%2B-lightgrey" alt="macOS 14.0+">
-  <img src="https://img.shields.io/badge/Arch-Apple%20Silicon%20%7C%20Intel-success" alt="Architecture">
-  <img src="https://img.shields.io/badge/License-MIT-orange" alt="License">
-</p>
+  <img src="https://img.shields.io/badge/Platform-macOS%2015.0%2B-lightgrey" alt="macOS 15.0+">
+  <img src="https://img.shields.io/badge/Arch-Apple%20Silicon%20%7C%20Intel-success" alt="Architecture"></p>
 
 ---
 
@@ -41,8 +39,8 @@
 ### 1. Download
 
 Visit [GitHub Releases](https://github.com/jixiaoyong/RightPlus-App/releases/latest) to download the package corresponding to your Mac:
-- **Apple Silicon (M1/M2/M3/M4)**: Download `RightPlus-0.1.0-arm64.zip`
-- **Intel Processors**: Download `RightPlus-0.1.0-x86_64.zip`
+- **Apple Silicon (M1/M2/M3/M4)**: Download `RightPlus-0.2.0-arm64.zip`
+- **Intel Processors**: Download `RightPlus-0.2.0-x86_64.zip`
 
 ### 2. Installation Steps
 

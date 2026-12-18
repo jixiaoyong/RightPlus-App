@@ -3,9 +3,65 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Right+ — The Native & Elegant Finder Extension for macOS</title>
-  <meta name="description" content="Right+ is a native macOS Finder extension. Built purely in Swift, fast, lightweight, and offline. Quick file creation, open with apps, copy paths, and instant terminal access.">
+  <title>Right+（RightPlus）— 免费的 macOS 访达右键菜单增强工具</title>
+  <meta name="description" content="RightPlus 是一款免费的 macOS 访达（Finder）右键菜单扩展，支持 macOS 15.0+：右键新建常用文件、用指定应用打开、拷贝路径与文件名、在终端中打开。纯 Swift 原生，零遥测，完全离线。">
   <link rel="icon" type="image/svg+xml" href="assets/logo.svg">
+  <link rel="canonical" href="https://jixiaoyong.github.io/RightPlus-App/">
+  <link rel="alternate" hreflang="zh-Hans" href="https://jixiaoyong.github.io/RightPlus-App/">
+  <link rel="alternate" hreflang="en" href="https://jixiaoyong.github.io/RightPlus-App/?lang=en">
+  <link rel="alternate" hreflang="x-default" href="https://jixiaoyong.github.io/RightPlus-App/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Right+">
+  <meta property="og:url" content="https://jixiaoyong.github.io/RightPlus-App/">
+  <meta property="og:title" content="Right+（RightPlus）— 免费的 macOS 访达右键菜单增强工具">
+  <meta property="og:description" content="RightPlus 是一款免费的 macOS 访达（Finder）右键菜单扩展，支持 macOS 15.0+：右键新建常用文件、用指定应用打开、拷贝路径与文件名、在终端中打开。纯 Swift 原生，零遥测，完全离线。">
+  <meta property="og:image" content="https://jixiaoyong.github.io/RightPlus-App/assets/logo.png">
+  <meta property="og:image:width" content="1024">
+  <meta property="og:image:height" content="1024">
+  <meta property="og:image:alt" content="Right+ App Icon">
+  <meta property="og:locale" content="zh_CN">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Right+（RightPlus）— 免费的 macOS 访达右键菜单增强工具">
+  <meta name="twitter:description" content="RightPlus 是一款免费的 macOS 访达（Finder）右键菜单扩展，支持 macOS 15.0+：右键新建常用文件、用指定应用打开、拷贝路径与文件名、在终端中打开。纯 Swift 原生，零遥测，完全离线。">
+  <meta name="twitter:image" content="https://jixiaoyong.github.io/RightPlus-App/assets/logo.png">
+  <meta name="twitter:image:alt" content="Right+ App Icon">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "Right+",
+    "alternateName": "RightPlus",
+    "description": "RightPlus 是一款免费的 macOS 访达（Finder）右键菜单扩展：右键新建常用文件、用指定应用打开、拷贝路径与文件名、在终端中打开。纯 Swift 原生，零遥测，完全离线。",
+    "operatingSystem": "macOS 15.0+",
+    "applicationCategory": "UtilitiesApplication",
+    "softwareVersion": "0.2.0",
+    "isAccessibleForFree": true,
+    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+    "url": "https://jixiaoyong.github.io/RightPlus-App/",
+    "downloadUrl": "https://github.com/jixiaoyong/RightPlus-App/releases/latest",
+    "image": "https://jixiaoyong.github.io/RightPlus-App/assets/logo.png",
+    "sameAs": ["https://github.com/jixiaoyong/RightPlus-App"],
+    "author": { "@type": "Person", "name": "jixiaoyong", "url": "https://github.com/jixiaoyong" }
+  }
+  </script>
+  <script type="application/ld+json" id="ld-faq">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      { "@type": "Question", "name": "RightPlus 是什么？", "acceptedAnswer": { "@type": "Answer", "text": "RightPlus（Right+）是一款免费的 macOS 访达右键菜单扩展，在 Finder 右键里直接新建常用文件、用指定应用打开、拷贝路径与文件名、在终端中打开当前目录。纯 Swift 原生，零遥测，完全离线。" } },
+      { "@type": "Question", "name": "支持哪些 macOS 版本和 Mac？", "acceptedAnswer": { "@type": "Answer", "text": "需要 macOS 15.0 或更高版本。Apple Silicon（M 系列）与 Intel 芯片的 Mac 都有对应的安装包，在 Releases 中按架构下载即可。" } },
+      { "@type": "Question", "name": "和付费的同类工具有什么区别？", "acceptedAnswer": { "@type": "Answer", "text": "同类工具订阅约 ¥18–¥58/年；RightPlus 免费，不联网、不埋点。它只专注右键最高频的几件事，不追求大而全。" } },
+      { "@type": "Question", "name": "如何安装？", "acceptedAnswer": { "@type": "Answer", "text": "从 GitHub Releases 下载对应架构的 zip，解压后把 RightPlus.app 移到「应用程序」，在终端执行一次 xattr -cr /Applications/RightPlus.app，再到「系统设置 → 隐私与安全性 → 扩展 → 访达扩展」启用 Right+。" } },
+      { "@type": "Question", "name": "为什么勾选扩展后，右键菜单没有立刻出现？", "acceptedAnswer": { "@type": "Answer", "text": "macOS 系统有时会深度缓存旧的 Finder 扩展状态。只需在终端中运行一次 killall Finder，访达自动重启后即可立即载入新扩展菜单。" } },
+      { "@type": "Question", "name": "软件会有常驻后台进程消耗 CPU / 内存吗？", "acceptedAnswer": { "@type": "Answer", "text": "完全不会。扩展完全由 macOS Finder 宿主在需要展示菜单时即时调用，宿主 App 仅用于修改配置与本地通知，内存占用通常低于 15MB，无感知无负担。" } },
+      { "@type": "Question", "name": "遇到问题或想要新模板，该去哪里反馈？", "acceptedAnswer": { "@type": "Answer", "text": "欢迎随时前往 GitHub Issues 发起讨论，我们会尽快维护和响应。" } },
+      { "@type": "Question", "name": "为什么免费？", "acceptedAnswer": { "@type": "Answer", "text": "个人项目，自己每天在用。issue 会认真看，并尽快回复。" } },
+      { "@type": "Question", "name": "收集数据吗？", "acceptedAnswer": { "@type": "Answer", "text": "不联网、不埋点、不上传。配置只存在本机。" } }
+    ]
+  }
+  </script>
   <style>
     /* ==========================================================================
        CSS Variables & Apple-inspired Theme Tokens
@@ -36,6 +92,14 @@
       --window-border: rgba(0, 0, 0, 0.12);
       --window-header: #f2f2f4;
       --dropdown-bg: rgba(255, 255, 255, 0.96);
+      --finder-bg: #ffffff;
+      --finder-sidebar: #f0eff4;
+      --menu-bg: rgba(236, 236, 238, 0.82);
+      --menu-border: rgba(0, 0, 0, 0.16);
+      --menu-text: #1d1d1f;
+      --menu-disabled: rgba(0, 0, 0, 0.3);
+      --menu-sep: rgba(0, 0, 0, 0.1);
+      --menu-hl: #0a64d6;
     }
 
     [data-theme="dark"] {
@@ -60,6 +124,14 @@
       --window-border: rgba(255, 255, 255, 0.12);
       --window-header: #1e1e22;
       --dropdown-bg: rgba(30, 30, 35, 0.96);
+      --finder-bg: #1e1e1e;
+      --finder-sidebar: #262628;
+      --menu-bg: rgba(44, 44, 46, 0.86);
+      --menu-border: rgba(255, 255, 255, 0.16);
+      --menu-text: #f5f5f7;
+      --menu-disabled: rgba(255, 255, 255, 0.3);
+      --menu-sep: rgba(255, 255, 255, 0.12);
+      --menu-hl: #0a64d6;
     }
 
     @media (prefers-color-scheme: dark) {
@@ -85,6 +157,14 @@
         --window-border: rgba(255, 255, 255, 0.12);
         --window-header: #1e1e22;
         --dropdown-bg: rgba(30, 30, 35, 0.96);
+        --finder-bg: #1e1e1e;
+        --finder-sidebar: #262628;
+        --menu-bg: rgba(44, 44, 46, 0.86);
+        --menu-border: rgba(255, 255, 255, 0.16);
+        --menu-text: #f5f5f7;
+        --menu-disabled: rgba(255, 255, 255, 0.3);
+        --menu-sep: rgba(255, 255, 255, 0.12);
+        --menu-hl: #0a64d6;
       }
     }
 
@@ -158,6 +238,11 @@
       letter-spacing: -0.01em;
     }
 
+    .brand b {
+      color: var(--accent);
+      font-weight: inherit;
+    }
+
     .brand img {
       width: 26px;
       height: 26px;
@@ -228,6 +313,29 @@
       text-align: center;
       padding: 0 1.5rem;
     }
+
+    .hero-brand {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 14px;
+      margin-bottom: 1.4rem;
+    }
+
+    .hero-brand img {
+      width: 68px;
+      height: 68px;
+      filter: drop-shadow(0 6px 16px var(--accent-glow));
+    }
+
+    .hero-brand span {
+      font-size: 30px;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      color: var(--text-hero);
+    }
+
+    .hero-brand b { color: var(--accent); }
 
     .hero-badge {
       display: inline-flex;
@@ -484,19 +592,289 @@
       font-weight: 500;
     }
 
-    .window-canvas {
-      padding: 2.5rem 1.5rem;
+    /* ---------- 可交互的访达右键菜单演示 ---------- */
+    .finder-demo {
+      position: relative;
+      display: flex;
+      height: 600px;
+      background: var(--finder-bg);
+      font-family: var(--font-stack);
+      font-size: 13px;
+      color: var(--menu-text);
+      user-select: none;
+      -webkit-user-select: none;
+    }
+
+    .finder-sidebar {
+      width: 170px;
+      flex-shrink: 0;
+      background: var(--finder-sidebar);
+      border-right: 1px solid var(--border-subtle);
+      padding: 14px 10px;
+    }
+
+    .finder-sidebar h5 {
+      font-size: 11px;
+      font-weight: 600;
+      color: var(--text-tertiary);
+      margin: 0 0 6px 8px;
+    }
+
+    .finder-sidebar div {
+      padding: 4px 8px;
+      border-radius: 5px;
+      color: var(--text-secondary);
+      white-space: nowrap;
+    }
+
+    .finder-sidebar div.on {
+      background: rgba(125, 125, 135, 0.18);
+      color: var(--menu-text);
+    }
+
+    .finder-main {
+      flex: 1;
+      min-width: 0;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .finder-grid {
+      flex: 1;
+      display: flex;
+      flex-wrap: wrap;
+      align-content: flex-start;
+      gap: 10px 6px;
+      padding: 22px 18px;
+      overflow: hidden;
+    }
+
+    .finder-item {
+      width: 96px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 4px;
+      cursor: default;
+    }
+
+    .finder-item .ficon {
+      width: 64px;
+      height: 64px;
       display: flex;
       align-items: center;
       justify-content: center;
-      background: radial-gradient(circle at center, rgba(125, 125, 135, 0.04) 0%, transparent 100%);
+      border-radius: 6px;
     }
 
-    .window-canvas img {
-      max-width: 100%;
-      height: auto;
-      border-radius: 8px;
-      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.12);
+    .finder-item .fname {
+      max-width: 96px;
+      padding: 1px 5px;
+      border-radius: 4px;
+      font-size: 12px;
+      text-align: center;
+      line-height: 1.3;
+      word-break: break-all;
+    }
+
+    .finder-item.sel .ficon { background: rgba(125, 125, 135, 0.2); }
+    .finder-item.sel .fname { background: var(--menu-hl); color: #fff; }
+    .finder-item.born { animation: rp-born 0.5s ease; }
+
+    @keyframes rp-born {
+      from { transform: scale(0.6); opacity: 0; }
+      to { transform: scale(1); opacity: 1; }
+    }
+
+    .finder-path {
+      height: 26px;
+      flex-shrink: 0;
+      border-top: 1px solid var(--border-subtle);
+      padding: 0 12px;
+      display: flex;
+      align-items: center;
+      font-size: 11px;
+      color: var(--text-tertiary);
+      white-space: nowrap;
+      overflow: hidden;
+    }
+
+    .finder-hint {
+      position: absolute;
+      right: 16px;
+      bottom: 38px;
+      padding: 6px 12px;
+      border-radius: 999px;
+      background: var(--accent);
+      color: #fff;
+      font-size: 12px;
+      font-weight: 600;
+      pointer-events: none;
+      transition: opacity 0.3s;
+      animation: rp-bounce 1.6s ease-in-out infinite;
+    }
+
+    @keyframes rp-bounce {
+      50% { transform: translateY(-4px); }
+    }
+
+    .rp-menu {
+      position: absolute;
+      z-index: 20;
+      min-width: 220px;
+      max-width: 300px;
+      padding: 5px;
+      border-radius: 7px;
+      background: var(--menu-bg);
+      border: 0.5px solid var(--menu-border);
+      box-shadow: 0 10px 32px rgba(0, 0, 0, 0.22), 0 0 0 0.5px rgba(0, 0, 0, 0.05);
+      backdrop-filter: blur(24px) saturate(180%);
+      -webkit-backdrop-filter: blur(24px) saturate(180%);
+      color: var(--menu-text);
+    }
+
+    .rp-row {
+      position: relative;
+      height: 22px;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      padding: 0 12px 0 18px;
+      border-radius: 4px;
+      white-space: nowrap;
+    }
+
+    /* 虚线框用伪元素外扩绘制，不占布局、不改行高，也不遮挡行的悬停高亮 */
+    .rp-group { position: relative; }
+    .rp-group::after {
+      content: '';
+      position: absolute;
+      inset: -2px;
+      border: 1px dashed color-mix(in srgb, var(--accent) 60%, transparent);
+      border-radius: 6px;
+      pointer-events: none;
+    }
+    .rp-row.disabled { color: var(--menu-disabled); }
+    .rp-row:not(.disabled):hover,
+    .rp-row:not(.disabled).hover,
+    .rp-row.open { background: var(--menu-hl); color: #fff; }
+    .rp-row:not(.disabled):hover .rp-sym,
+    .rp-row:not(.disabled).hover .rp-sym,
+    .rp-row.open .rp-sym { color: #fff; }
+
+    .rp-row .rp-label {
+      flex: 1;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .rp-row .rp-chev {
+      margin-left: 18px;
+      font-size: 12px;
+      opacity: 0.7;
+    }
+
+    .rp-ico {
+      width: 16px;
+      height: 16px;
+      flex-shrink: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .rp-sym { color: var(--text-secondary); }
+
+    .rp-sep {
+      height: 1px;
+      margin: 5px 10px;
+      background: var(--menu-sep);
+    }
+
+    .rp-tags {
+      display: flex;
+      gap: 7px;
+      padding: 4px 18px;
+    }
+
+    .rp-tags i {
+      width: 12px;
+      height: 12px;
+      border-radius: 50%;
+    }
+
+    .rp-toast {
+      position: absolute;
+      z-index: 30;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      max-width: 340px;
+      padding: 10px 14px;
+      border-radius: 12px;
+      background: var(--menu-bg);
+      border: 0.5px solid var(--menu-border);
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+      backdrop-filter: blur(24px);
+      -webkit-backdrop-filter: blur(24px);
+      pointer-events: none;
+      animation: rp-born 0.25s ease;
+    }
+
+    .rp-toast b { display: block; font-size: 13px; }
+    .rp-toast small {
+      display: block;
+      font-size: 11.5px;
+      color: var(--text-secondary);
+      white-space: pre-line;
+      word-break: break-all;
+    }
+
+    .rp-toast.term {
+      background: #1e1e1e;
+      color: #e5e5e5;
+      font-family: var(--font-mono);
+      font-size: 12px;
+    }
+
+    .demo-legend {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 0.4rem 1.4rem;
+      padding: 0.8rem 1rem;
+      border-top: 1px solid var(--border-subtle);
+      font-size: 0.8rem;
+      color: var(--text-secondary);
+    }
+
+    .demo-legend i {
+      display: inline-block;
+      width: 12px;
+      height: 12px;
+      margin-right: 6px;
+      vertical-align: -1px;
+      border-radius: 3px;
+      border: 1px dashed color-mix(in srgb, var(--accent) 70%, transparent);
+    }
+
+    .demo-cursor {
+      position: absolute;
+      left: 0;
+      top: 0;
+      z-index: 40;
+      pointer-events: none;
+      opacity: 0;
+      transition: transform 0.7s cubic-bezier(0.45, 0, 0.2, 1), opacity 0.25s ease;
+      filter: drop-shadow(0 1px 2px rgba(0, 0, 0, 0.35));
+    }
+    .demo-cursor.on { opacity: 1; }
+    .demo-cursor svg { display: block; transform-origin: 2px 2px; transition: transform 0.12s ease; }
+    .demo-cursor.press svg { transform: scale(0.82); }
+
+    @media (max-width: 720px) {
+      .finder-sidebar { display: none; }
+      .finder-demo { height: 560px; }
     }
 
     /* ==========================================================================
@@ -612,6 +990,87 @@
       -webkit-backdrop-filter: blur(25px);
     }
 
+    .install-group-label {
+      font-size: 0.85rem;
+      font-weight: 600;
+      color: var(--accent);
+      letter-spacing: 0.02em;
+      margin: 0 0 0.7rem 0.4rem;
+    }
+
+    .step-downloads {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 0.6rem 1.1rem;
+      margin-top: 0.9rem;
+    }
+
+    .btn-step-download {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.45rem;
+      padding: 0.5rem 1.05rem;
+      border-radius: 980px;
+      background-color: var(--accent);
+      color: #fff;
+      font-size: 0.88rem;
+      font-weight: 600;
+      text-decoration: none;
+      box-shadow: 0 4px 14px var(--accent-glow);
+      transition: background-color 0.2s ease;
+    }
+
+    .btn-step-download:hover { background-color: var(--accent-hover); }
+
+    .step-link {
+      color: var(--accent);
+      font-size: 0.86rem;
+      text-decoration: none;
+    }
+
+    .step-link:hover { text-decoration: underline; }
+
+    .download-cta {
+      text-align: center;
+      padding: 2.6rem 1.5rem;
+      border-radius: 24px;
+      background: var(--bg-card);
+      border: 1px solid var(--border-card);
+      box-shadow: var(--shadow-md);
+      backdrop-filter: blur(25px);
+      -webkit-backdrop-filter: blur(25px);
+    }
+
+    .download-cta img {
+      display: block;
+      margin: 0 auto 1rem;
+      filter: drop-shadow(0 6px 16px var(--accent-glow));
+    }
+
+    .download-cta h2 {
+      font-size: clamp(1.6rem, 3vw, 2.1rem);
+      font-weight: 700;
+      letter-spacing: -0.025em;
+      color: var(--text-hero);
+      margin-bottom: 0.5rem;
+    }
+
+    .download-cta p {
+      color: var(--text-secondary);
+      font-size: 1rem;
+    }
+
+    .download-cta .step-downloads {
+      justify-content: center;
+      margin-top: 1.4rem;
+    }
+
+    .download-cta .btn-step-download {
+      padding: 0.7rem 1.4rem;
+      font-size: 0.98rem;
+    }
+
     .steps-timeline {
       display: flex;
       flex-direction: column;
@@ -641,6 +1100,7 @@
 
     .step-content {
       flex: 1;
+      min-width: 0;
     }
 
     .step-content h4 {
@@ -666,11 +1126,23 @@
       display: flex;
       align-items: center;
       justify-content: space-between;
+      gap: 0.75rem;
       margin-top: 0.8rem;
+    }
+
+    /* 指令只占一行，超出部分省略；复制时仍取完整文本 */
+    .code-pill > span {
+      flex: 1;
+      min-width: 0;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
       user-select: all;
     }
 
     .btn-copy {
+      flex-shrink: 0;
+      white-space: nowrap;
       background: transparent;
       border: none;
       color: var(--accent);
@@ -744,7 +1216,7 @@
     }
 
     .faq-item.active .faq-answer {
-      max-height: 200px;
+      max-height: 400px;
       padding-bottom: 1.25rem;
     }
 
@@ -781,7 +1253,7 @@
     <div class="nav-inner">
       <a href="#" class="brand">
         <img src="assets/logo.svg" alt="Right+ Logo">
-        <span>Right+</span>
+        <span>Right<b>+</b></span>
       </a>
       
       <ul class="nav-center">
@@ -816,7 +1288,7 @@
         </button>
 
         <!-- GitHub Link -->
-        <a href="https://github.com/jixiaoyong/RightPlus-App" target="_blank" class="pill-btn" aria-label="GitHub Repository">
+        <a href="https://github.com/jixiaoyong/RightPlus-App" target="_blank" class="pill-btn" aria-label="GitHub" title="GitHub">
           <svg width="15" height="15" viewBox="0 0 16 16" fill="currentColor">
             <path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/>
           </svg>
@@ -827,6 +1299,10 @@
 
   <!-- Hero Section -->
   <section class="hero">
+    <div class="hero-brand">
+      <img src="assets/logo.svg" alt="Right+ App Icon">
+      <span>Right<b>+</b></span>
+    </div>
     <div class="hero-badge">
       <!-- Sparkle SVG icon -->
       <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
@@ -843,7 +1319,7 @@
       macOS 的右键菜单十年没变：新建文件要先开 App 再另存为，剪切文件要靠拖拽，复制路径要手敲。RightPlus 把这些 Windows 上理所当然的事，带回 Finder 右键。
     </p>
     <p data-i18n="hero.anchor" style="font-weight:600;color:var(--text-hero);margin-top:-0.5rem;">
-      同类工具每年收费 ¥18–$25。RightPlus 免费、开源、零遥测、完全离线。
+      同类工具订阅约 ¥18–¥58/年。RightPlus 免费、零遥测、完全离线。
     </p>
 
     <!-- Download Split Button & Sublink -->
@@ -913,8 +1389,27 @@
         </div>
         <div class="window-title" data-i18n="preview.title">Finder — Right+ 菜单预览</div>
       </div>
-      <div class="window-canvas">
-        <img src="assets/menu-preview.svg" alt="Right+ Finder 菜单预览">
+      <div class="finder-demo" id="finder-demo">
+        <aside class="finder-sidebar">
+          <h5 data-i18n="demo.favorites">个人收藏</h5>
+          <div data-i18n="demo.recents">最近使用</div>
+          <div data-i18n="demo.apps">应用程序</div>
+          <div data-i18n="demo.desktop">桌面</div>
+          <div class="on" data-i18n="demo.documents">文稿</div>
+          <div data-i18n="demo.downloads">下载</div>
+        </aside>
+        <div class="finder-main">
+          <div class="finder-grid" id="finder-grid"></div>
+          <div class="finder-path" id="finder-path"></div>
+        </div>
+        <div class="finder-hint" id="finder-hint" data-i18n="demo.hint">右键点击文件或空白处试试</div>
+        <div class="demo-cursor" id="demo-cursor" aria-hidden="true">
+          <svg width="20" height="26" viewBox="0 0 20 26"><path d="M2 2v19.5l4.8-4.6 3.1 7.2 3.4-1.5-3.1-7H16.5z" fill="#000" stroke="#fff" stroke-width="1.6" stroke-linejoin="round"/></svg>
+        </div>
+      </div>
+      <div class="demo-legend">
+        <span><i></i><span data-i18n="demo.legend1">虚线框内为 Right+ 添加的菜单项，其余是访达原生菜单</span></span>
+        <span data-i18n="demo.legend2">演示配置：钉选了 Markdown 与 VS Code，其余收进子菜单</span>
       </div>
     </div>
   </div>
@@ -1010,12 +1505,12 @@
   <section class="section" id="install">
     <div class="section-header">
       <div class="section-badge" data-i18n="install.badge">GETTING STARTED</div>
-      <h2 data-i18n="install.title">安装，三选一</h2>
-      <p data-i18n="install.sub">最省事的是把活交给你的 Agent；自己动手也只需三步。</p>
+      <h2 data-i18n="install.title">安装，二选一</h2>
+      <p data-i18n="install.sub">最省事的是交给你的 Agent；自己动手也只需三步。</p>
     </div>
 
-
-    <div class="install-card" style="margin-bottom:1.5rem;border:2px solid var(--accent);">
+    <div class="install-group-label" data-i18n="install.way1">方式一：交给 Agent</div>
+    <div class="install-card" style="margin-bottom:2.2rem;border:2px solid var(--accent);">
       <div class="steps-timeline">
         <div class="step-row">
           <div class="step-number">AI</div>
@@ -1023,8 +1518,12 @@
             <h4 data-i18n="install.agent.title">交给你的 Agent（推荐）</h4>
             <p data-i18n="install.agent.desc">把下面这段发给你的 AI Agent（Claude Code / Codex / Cursor 等），它会替你装好：</p>
             <div class="code-pill">
-              <span id="agent-prompt">帮我安装 RightPlus（macOS Finder 右键扩展，开源）：从 https://github.com/jixiaoyong/RightPlus-App/releases 下载最新版对应架构的 zip，解压后把 RightPlus.app 移到 /Applications，执行 xattr -cr /Applications/RightPlus.app 去除隔离标记，然后提醒我到「系统设置 → 隐私与安全性 → 扩展 → 访达扩展」勾选启用 RightPlus。装完告诉我版本号。</span>
+              <span id="agent-prompt" data-i18n="install.agent.prompt">帮我安装 RightPlus（macOS Finder 右键扩展）：从 https://github.com/jixiaoyong/RightPlus-App/releases 下载最新版对应架构的 zip，解压后把 RightPlus.app 移到 /Applications，执行 xattr -cr /Applications/RightPlus.app 去除隔离标记，然后提醒我到「系统设置 → 隐私与安全性 → 扩展 → 访达扩展」勾选启用 RightPlus。装完告诉我版本号。</span>
               <button class="btn-copy" onclick="copyAgentPrompt()">
+                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
+                  <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+                </svg>
                 <span id="copy-agent-text" data-i18n="install.agent.copyBtn">复制指令</span>
               </button>
             </div>
@@ -1033,6 +1532,7 @@
       </div>
     </div>
 
+    <div class="install-group-label" data-i18n="install.way2">方式二：手动安装（三步）</div>
     <div class="install-card">
       <div class="steps-timeline">
         <div class="step-row">
@@ -1040,6 +1540,16 @@
           <div class="step-content">
             <h4 data-i18n="install.s1.title">下载并拖入“应用程序”</h4>
             <p data-i18n="install.s1.desc">从 Releases 下载对应架构的 Zip 压缩包，解压后将 <code>RightPlus.app</code> 拖入系统 <strong>访达 -> 应用程序</strong> 文件夹。</p>
+            <div class="step-downloads">
+              <a href="https://github.com/jixiaoyong/RightPlus-App/releases/latest" class="btn-step-download">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M12.152 6.896c-.948 0-2.415-1.078-3.96-1.04-2.04.027-3.91 1.183-4.961 3.014-2.117 3.675-.546 9.103 1.519 12.09 1.013 1.454 2.208 3.09 3.792 3.039 1.52-.065 2.09-.987 3.935-.987 1.831 0 2.35.987 3.96.948 1.637-.026 2.676-1.48 3.676-2.948 1.156-1.688 1.636-3.325 1.662-3.415-.039-.013-3.182-1.221-3.22-4.857-.026-3.04 2.48-4.494 2.597-4.559-1.429-2.09-3.623-2.324-4.39-2.376-2-.156-3.675 1.09-4.61 1.09zM15.53 3.83c.843-1.012 1.4-2.427 1.245-3.83-1.207.052-2.662.805-3.532 1.818-.78.896-1.454 2.338-1.273 3.714 1.338.104 2.715-.688 3.559-1.701z"/>
+                </svg>
+                <span data-i18n="install.s1.apple">下载 Apple Silicon 版</span>
+              </a>
+              <a href="https://github.com/jixiaoyong/RightPlus-App/releases/latest" class="step-link" data-i18n="install.s1.intel">Intel 版 (x86_64)</a>
+              <a href="https://github.com/jixiaoyong/RightPlus-App/releases" target="_blank" class="step-link" data-i18n="install.s1.all">所有版本</a>
+            </div>
           </div>
         </div>
 
@@ -1047,7 +1557,7 @@
           <div class="step-number">2</div>
           <div class="step-content">
             <h4 data-i18n="install.s2.title">放行 Gatekeeper 隔离（首次运行）</h4>
-            <p data-i18n="install.s2.desc">RightPlus 是个人开源项目，没有购买 Apple 每年 $99 的开发者公证，所以系统会提示无法验证开发者。在<strong>终端 (Terminal)</strong> 执行一次以下命令即可；不放心的话源码在 GitHub，可以自己构建：</p>
+            <p data-i18n="install.s2.desc">RightPlus 是个人项目，没有购买 Apple 每年 $99 的开发者公证，所以系统会提示无法验证开发者。在<strong>终端 (Terminal)</strong> 执行一次以下命令即可：</p>
             <div class="code-pill">
               <span id="gatekeeper-cmd">xattr -cr /Applications/RightPlus.app</span>
               <button class="btn-copy" onclick="copyCommand()">
@@ -1072,6 +1582,25 @@
     </div>
   </section>
 
+  <!-- Download CTA -->
+  <section class="section" id="download">
+    <div class="download-cta">
+      <img src="assets/logo.svg" alt="Right+ App Icon" width="56" height="56">
+      <h2 data-i18n="download.title">准备好了？下载 Right+</h2>
+      <p data-i18n="download.sub">免费下载，支持 macOS 15.0+，Apple Silicon 与 Intel 均可用。</p>
+      <div class="step-downloads">
+        <a href="https://github.com/jixiaoyong/RightPlus-App/releases/latest" class="btn-step-download">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M12.152 6.896c-.948 0-2.415-1.078-3.96-1.04-2.04.027-3.91 1.183-4.961 3.014-2.117 3.675-.546 9.103 1.519 12.09 1.013 1.454 2.208 3.09 3.792 3.039 1.52-.065 2.09-.987 3.935-.987 1.831 0 2.35.987 3.96.948 1.637-.026 2.676-1.48 3.676-2.948 1.156-1.688 1.636-3.325 1.662-3.415-.039-.013-3.182-1.221-3.22-4.857-.026-3.04 2.48-4.494 2.597-4.559-1.429-2.09-3.623-2.324-4.39-2.376-2-.156-3.675 1.09-4.61 1.09zM15.53 3.83c.843-1.012 1.4-2.427 1.245-3.83-1.207.052-2.662.805-3.532 1.818-.78.896-1.454 2.338-1.273 3.714 1.338.104 2.715-.688 3.559-1.701z"/>
+          </svg>
+          <span data-i18n="install.s1.apple">下载 Apple Silicon 版</span>
+        </a>
+        <a href="https://github.com/jixiaoyong/RightPlus-App/releases/latest" class="step-link" data-i18n="install.s1.intel">Intel 版 (x86_64)</a>
+        <a href="https://github.com/jixiaoyong/RightPlus-App/releases" target="_blank" class="step-link" data-i18n="install.s1.all">所有版本</a>
+      </div>
+    </div>
+  </section>
+
   <!-- FAQ Section -->
   <section class="section" id="faq">
     <div class="section-header">
@@ -1081,6 +1610,46 @@
     </div>
 
     <div class="faq-list">
+      <div class="faq-item">
+        <button class="faq-question">
+          <span data-i18n="faq.q0">RightPlus 是什么？</span>
+          <svg class="faq-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"></polyline></svg>
+        </button>
+        <div class="faq-answer">
+          <p data-i18n="faq.a0">RightPlus（Right+）是一款免费的 macOS 访达右键菜单扩展，在 Finder 右键里直接新建常用文件、用指定应用打开、拷贝路径与文件名、在终端中打开当前目录。纯 Swift 原生，零遥测，完全离线。</p>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-question">
+          <span data-i18n="faq.q6">支持哪些 macOS 版本和 Mac？</span>
+          <svg class="faq-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"></polyline></svg>
+        </button>
+        <div class="faq-answer">
+          <p data-i18n="faq.a6">需要 macOS 15.0 或更高版本。Apple Silicon（M 系列）与 Intel 芯片的 Mac 都有对应的安装包，在 Releases 中按架构下载即可。</p>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-question">
+          <span data-i18n="faq.q7">和付费的同类工具有什么区别？</span>
+          <svg class="faq-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"></polyline></svg>
+        </button>
+        <div class="faq-answer">
+          <p data-i18n="faq.a7">同类工具订阅约 ¥18–¥58/年；RightPlus 免费，不联网、不埋点。它只专注右键最高频的几件事，不追求大而全。</p>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-question">
+          <span data-i18n="faq.q8">如何安装？</span>
+          <svg class="faq-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"></polyline></svg>
+        </button>
+        <div class="faq-answer">
+          <p data-i18n="faq.a8">从 GitHub Releases 下载对应架构的 zip，解压后把 RightPlus.app 移到「应用程序」，在终端执行一次 xattr -cr /Applications/RightPlus.app，再到「系统设置 → 隐私与安全性 → 扩展 → 访达扩展」启用 Right+。</p>
+        </div>
+      </div>
+
       <div class="faq-item">
         <button class="faq-question">
           <span data-i18n="faq.q1">为什么勾选扩展后，右键菜单没有立刻出现？</span>
@@ -1113,7 +1682,7 @@
           </svg>
         </button>
         <div class="faq-answer">
-          <p data-i18n="faq.a3">欢迎随时前往官方公开仓库的 <a href="https://github.com/jixiaoyong/RightPlus-App/issues" target="_blank">GitHub Issues</a> 发起讨论，我们积极维护并快速响应。</p>
+          <p data-i18n="faq.a3" data-i18n-html>欢迎随时前往 <a href="https://github.com/jixiaoyong/RightPlus-App/issues" target="_blank">GitHub Issues</a> 发起讨论，我们会尽快维护和响应。</p>
         </div>
       </div>
 
@@ -1123,7 +1692,7 @@
           <svg class="faq-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"></polyline></svg>
         </button>
         <div class="faq-answer">
-          <p data-i18n="faq.a4">个人项目，自己每天在用。维护精力有限，issue 会认真看，但不保证时效。</p>
+          <p data-i18n="faq.a4">个人项目，自己每天在用。issue 会认真看，并尽快回复。</p>
         </div>
       </div>
 
@@ -1133,7 +1702,7 @@
           <svg class="faq-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"></polyline></svg>
         </button>
         <div class="faq-answer">
-          <p data-i18n="faq.a5">不联网、不埋点、不上传。配置只存在本机，源码公开可查。</p>
+          <p data-i18n="faq.a5">不联网、不埋点、不上传。配置只存在本机。</p>
         </div>
       </div>
     </div>
@@ -1142,7 +1711,7 @@
   <!-- Footer -->
   <footer>
     <p>© 2026 Right+ Project. Created with craft by <a href="https://github.com/jixiaoyong" target="_blank">jixiaoyong</a>.</p>
-    <p style="margin-top: 0.4rem; font-size: 0.8rem; color: var(--text-tertiary);" data-i18n="footer.builtFor">Native for macOS 14.0+ · Pure Swift · 100% Offline</p>
+    <p style="margin-top: 0.4rem; font-size: 0.8rem; color: var(--text-tertiary);" data-i18n="footer.builtFor">Native for macOS 15.0+ · Pure Swift · 100% Offline</p>
   </footer>
 
   <!-- ==========================================================================
@@ -1158,12 +1727,72 @@
         "nav.releases": "发行日志",
         "hero.title": "别再为新建一个文件，打开三个 App。",
         "hero.subtitle": "macOS 的右键菜单十年没变：新建文件要先开 App 再另存为，剪切文件要靠拖拽，复制路径要手敲。RightPlus 把这些 Windows 上理所当然的事，带回 Finder 右键。",
-        "hero.anchor": "同类工具每年收费 ¥18–$25。RightPlus 免费、开源、零遥测、完全离线。",
+        "meta.title": "Right+（RightPlus）— 免费的 macOS 访达右键菜单增强工具",
+        "meta.description": "RightPlus 是一款免费的 macOS 访达（Finder）右键菜单扩展，支持 macOS 15.0+：右键新建常用文件、用指定应用打开、拷贝路径与文件名、在终端中打开。纯 Swift 原生，零遥测，完全离线。",
+        "hero.anchor": "同类工具订阅约 ¥18–¥58/年。RightPlus 免费、零遥测、完全离线。",
         "hero.downloadApple": "下载 Apple Silicon 版本 (M系列)",
         "hero.downloadIntel": "Intel 芯片版本 (x86_64)",
         "hero.intelDesc": "适用于搭载 Intel Core 处理器的老款 Mac",
         "hero.allReleasesLink": "在 GitHub 上查看全部 Releases",
-        "preview.title": "Finder — Right+ 菜单预览",
+        "preview.title": "Project — 可交互演示",
+        "demo.favorites": "个人收藏",
+        "demo.recents": "最近使用",
+        "demo.apps": "应用程序",
+        "demo.desktop": "桌面",
+        "demo.documents": "文稿",
+        "demo.downloads": "下载",
+        "demo.hint": "右键点击文件或空白处试试",
+        "demo.legend1": "虚线框内为 Right+ 添加的菜单项，其余是访达原生菜单",
+        "demo.legend2": "演示配置：钉选了 Markdown 与 VS Code，其余收进子菜单",
+        "demo.path": "Macintosh HD › 用户 › you › 文稿 › Project",
+        "demo.n.open": "打开",
+        "demo.n.openWith": "打开方式",
+        "demo.n.trash": "移到废纸篓",
+        "demo.n.info": "显示简介",
+        "demo.n.rename": "重新命名",
+        "demo.n.compress": "压缩“%s”",
+        "demo.n.duplicate": "复制",
+        "demo.n.alias": "制作替身",
+        "demo.n.quickLook": "快速查看",
+        "demo.n.copy": "拷贝“%s”",
+        "demo.n.share": "共享…",
+        "demo.n.tags": "标签…",
+        "demo.n.quickActions": "快速操作",
+        "demo.n.newFolder": "新建文件夹",
+        "demo.n.useGroups": "使用群组",
+        "demo.n.sortBy": "排序方式",
+        "demo.n.viewOptions": "查看显示选项",
+        "demo.n.multi": "%d 个项目",
+        "demo.menu.new": "新建文件",
+        "demo.menu.openWith": "打开方式",
+        "demo.openWith": "在 %s 中打开",
+        "demo.smartHint": "仅列出可打开当前目标的应用",
+        "demo.copyPath": "拷贝路径",
+        "demo.copyFilename": "拷贝文件名",
+        "demo.openTerminal": "在终端中打开",
+        "demo.item.folder": "文件夹",
+        "demo.item.txt": "文本文档 (.txt)",
+        "demo.item.md": "Markdown (.md)",
+        "demo.item.json": "JSON 文档 (.json)",
+        "demo.item.csv": "CSV 表格 (.csv)",
+        "demo.item.sh": "Shell 脚本 (.sh)",
+        "demo.item.env": ".env 配置文件",
+        "demo.item.docx": "Word 文档 (.docx)",
+        "demo.item.xlsx": "Excel 表格 (.xlsx)",
+        "demo.item.pptx": "PowerPoint 演示 (.pptx)",
+        "demo.item.pages": "Pages 文档 (.pages)",
+        "demo.item.numbers": "Numbers 表格 (.numbers)",
+        "demo.item.key": "Keynote 演示 (.key)",
+        "demo.item.clipboardText": "从剪贴板新建文本",
+        "demo.item.clipboardImage": "从剪贴板新建图片",
+        "demo.untitled": "未命名",
+        "demo.toast.path": "已拷贝路径",
+        "demo.toast.filename": "已拷贝文件名",
+        "demo.toast.paths": "已拷贝 %d 个路径",
+        "demo.toast.filenames": "已拷贝 %d 个文件名",
+        "demo.toast.summary": "%s 等 %d 个项目",
+        "demo.toast.opened": "已用 %s 打开（演示）",
+        "demo.toast.native": "这是访达原生菜单项，演示中不执行",
         "features.badge": "FEATURES",
         "features.title": "专注打磨每一项高频细节",
         "features.sub": "不追求臃肿堆叠，将 Finder 右键最迫切的几件事做到极致。",
@@ -1180,14 +1809,22 @@
         "features.c6.title": "100% 离线 & 隐私安全",
         "features.c6.desc": "纯本地单机独立运行，绝无任何网络连接、不上传任何数据埋点，所有配置与缓存仅保存在本机 App Group。",
         "install.badge": "GETTING STARTED",
-        "install.title": "安装，三选一",
-        "install.sub": "最省事的是把活交给你的 Agent；自己动手也只需三步。",
+        "install.title": "安装，二选一",
+        "install.sub": "最省事的是交给你的 Agent；自己动手也只需三步。",
+        "install.way1": "方式一：交给 Agent",
+        "install.way2": "方式二：手动安装（三步）",
+        "install.s1.apple": "下载 Apple Silicon 版",
+        "install.s1.intel": "Intel 版 (x86_64)",
+        "install.s1.all": "所有版本",
+        "download.title": "准备好了？下载 Right+",
+        "download.sub": "免费下载，支持 macOS 15.0+，Apple Silicon 与 Intel 均可用。",
         "install.s1.title": "下载并拖入“应用程序”",
         "install.s1.desc": "从 Releases 下载对应架构的 Zip 压缩包，解压后将 RightPlus.app 拖入系统 访达 -> 应用程序 文件夹。",
         "install.s2.title": "放行 Gatekeeper 隔离（首次运行）",
-        "install.s2.desc": "RightPlus 是个人开源项目，没有购买 Apple 每年 $99 的开发者公证，所以系统会提示无法验证开发者。在终端执行一次以下命令即可；不放心的话源码在 GitHub，可以自己构建：",
+        "install.s2.desc": "RightPlus 是个人项目，没有购买 Apple 每年 $99 的开发者公证，所以系统会提示无法验证开发者。在终端执行一次以下命令即可：",
         "install.agent.title": "交给你的 Agent（推荐）",
         "install.agent.desc": "把下面这段发给你的 AI Agent（Claude Code / Codex / Cursor 等），它会替你装好：",
+        "install.agent.prompt": "帮我安装 RightPlus（macOS Finder 右键扩展）：从 https://github.com/jixiaoyong/RightPlus-App/releases 下载最新版对应架构的 zip，解压后把 RightPlus.app 移到 /Applications，执行 xattr -cr /Applications/RightPlus.app 去除隔离标记，然后提醒我到「系统设置 → 隐私与安全性 → 扩展 → 访达扩展」勾选启用 RightPlus。装完告诉我版本号。",
         "install.agent.copyBtn": "复制指令",
         "install.copyBtn": "复制命令",
         "install.copySuccess": "已复制！",
@@ -1196,17 +1833,25 @@
         "faq.badge": "FAQ",
         "faq.title": "常见问题",
         "faq.sub": "遇到配置或显示疑惑？这里有你需要的答案。",
+        "faq.q0": "RightPlus 是什么？",
+        "faq.a0": "RightPlus（Right+）是一款免费的 macOS 访达右键菜单扩展，在 Finder 右键里直接新建常用文件、用指定应用打开、拷贝路径与文件名、在终端中打开当前目录。纯 Swift 原生，零遥测，完全离线。",
+        "faq.q6": "支持哪些 macOS 版本和 Mac？",
+        "faq.a6": "需要 macOS 15.0 或更高版本。Apple Silicon（M 系列）与 Intel 芯片的 Mac 都有对应的安装包，在 Releases 中按架构下载即可。",
+        "faq.q7": "和付费的同类工具有什么区别？",
+        "faq.a7": "同类工具订阅约 ¥18–¥58/年；RightPlus 免费，不联网、不埋点。它只专注右键最高频的几件事，不追求大而全。",
+        "faq.q8": "如何安装？",
+        "faq.a8": "从 GitHub Releases 下载对应架构的 zip，解压后把 RightPlus.app 移到「应用程序」，在终端执行一次 xattr -cr /Applications/RightPlus.app，再到「系统设置 → 隐私与安全性 → 扩展 → 访达扩展」启用 Right+。",
         "faq.q1": "为什么勾选扩展后，右键菜单没有立刻出现？",
         "faq.a1": "macOS 系统有时会深度缓存旧的 Finder 扩展状态。只需在终端中运行一次 killall Finder，访达自动重启后即可立即载入新扩展菜单。",
         "faq.q2": "软件会有常驻后台进程消耗 CPU / 内存吗？",
         "faq.a2": "完全不会。扩展完全由 macOS Finder 宿主在需要展示菜单时即时调用，宿主 App 仅用于修改配置与本地通知，内存占用通常低于 15MB，无感知无负担。",
         "faq.q3": "遇到问题或想要新模板，该去哪里反馈？",
-        "faq.a3": "欢迎随时前往官方公开仓库的 GitHub Issues 发起讨论，我们积极维护并快速响应。",
+        "faq.a3": "欢迎随时前往 <a href=\"https://github.com/jixiaoyong/RightPlus-App/issues\" target=\"_blank\">GitHub Issues</a> 发起讨论，我们会尽快维护和响应。",
         "faq.q4": "为什么免费？",
-        "faq.a4": "个人项目，自己每天在用。维护精力有限，issue 会认真看，但不保证时效。",
+        "faq.a4": "个人项目，自己每天在用。issue 会认真看，并尽快回复。",
         "faq.q5": "收集数据吗？",
-        "faq.a5": "不联网、不埋点、不上传。配置只存在本机，源码公开可查。",
-        "footer.builtFor": "Native for macOS 14.0+ · 纯 Swift 原生 · 100% 离线无联网"
+        "faq.a5": "不联网、不埋点、不上传。配置只存在本机。",
+        "footer.builtFor": "Native for macOS 15.0+ · 纯 Swift 原生 · 100% 离线无联网"
       },
       en: {
         "nav.features": "Features",
@@ -1215,12 +1860,72 @@
         "nav.releases": "Releases",
         "hero.title": "Stop opening three apps just to create one file.",
         "hero.subtitle": "Finder's right-click menu hasn't changed in a decade: creating a file means opening an app first, cutting files means dragging, copying a path means typing it by hand. RightPlus brings the basics back.",
-        "hero.anchor": "Similar tools charge ¥18–$25 a year. RightPlus is free, open source, zero telemetry, fully offline.",
+        "meta.title": "Right+ (RightPlus) — Free Finder Right-Click Menu for macOS",
+        "meta.description": "RightPlus is a free Finder context menu extension for macOS 15.0+. Create new files, open items with chosen apps, copy paths and filenames, and open Terminal right from the right-click menu. Native Swift, zero telemetry, fully offline.",
+        "hero.anchor": "Similar tools charge about $2.49–$19.99 per year. RightPlus is free, zero telemetry, fully offline.",
         "hero.downloadApple": "Download for Apple Silicon (M Series)",
         "hero.downloadIntel": "Intel Processor Version (x86_64)",
         "hero.intelDesc": "For older Mac computers powered by Intel processors",
         "hero.allReleasesLink": "View all releases on GitHub",
-        "preview.title": "Finder — Right+ Context Menu Preview",
+        "preview.title": "Project — Interactive demo",
+        "demo.favorites": "Favorites",
+        "demo.recents": "Recents",
+        "demo.apps": "Applications",
+        "demo.desktop": "Desktop",
+        "demo.documents": "Documents",
+        "demo.downloads": "Downloads",
+        "demo.hint": "Right-click a file or empty space",
+        "demo.legend1": "Items inside the dashed frame are added by Right+; the rest is Finder's own menu",
+        "demo.legend2": "Demo setup: Markdown and VS Code pinned, everything else in submenus",
+        "demo.path": "Macintosh HD › Users › you › Documents › Project",
+        "demo.n.open": "Open",
+        "demo.n.openWith": "Open With",
+        "demo.n.trash": "Move to Trash",
+        "demo.n.info": "Get Info",
+        "demo.n.rename": "Rename",
+        "demo.n.compress": "Compress “%s”",
+        "demo.n.duplicate": "Duplicate",
+        "demo.n.alias": "Make Alias",
+        "demo.n.quickLook": "Quick Look",
+        "demo.n.copy": "Copy “%s”",
+        "demo.n.share": "Share…",
+        "demo.n.tags": "Tags…",
+        "demo.n.quickActions": "Quick Actions",
+        "demo.n.newFolder": "New Folder",
+        "demo.n.useGroups": "Use Groups",
+        "demo.n.sortBy": "Sort By",
+        "demo.n.viewOptions": "Show View Options",
+        "demo.n.multi": "%d Items",
+        "demo.menu.new": "New File",
+        "demo.menu.openWith": "Open With",
+        "demo.openWith": "Open in %s",
+        "demo.smartHint": "Only apps that can open the current item are listed",
+        "demo.copyPath": "Copy Path",
+        "demo.copyFilename": "Copy Filename",
+        "demo.openTerminal": "Open in Terminal",
+        "demo.item.folder": "Folder",
+        "demo.item.txt": "Text (txt)",
+        "demo.item.md": "Markdown (.md)",
+        "demo.item.json": "JSON (.json)",
+        "demo.item.csv": "CSV (.csv)",
+        "demo.item.sh": "Shell (.sh)",
+        "demo.item.env": ".env File",
+        "demo.item.docx": "Word (.docx)",
+        "demo.item.xlsx": "Excel (.xlsx)",
+        "demo.item.pptx": "PowerPoint (.pptx)",
+        "demo.item.pages": "Pages (.pages)",
+        "demo.item.numbers": "Numbers (.numbers)",
+        "demo.item.key": "Keynote (.key)",
+        "demo.item.clipboardText": "New Text from Clipboard",
+        "demo.item.clipboardImage": "New Image from Clipboard",
+        "demo.untitled": "Untitled",
+        "demo.toast.path": "Path Copied",
+        "demo.toast.filename": "Filename Copied",
+        "demo.toast.paths": "%d Paths Copied",
+        "demo.toast.filenames": "%d Filenames Copied",
+        "demo.toast.summary": "%s and %d items",
+        "demo.toast.opened": "Opened in %s (demo)",
+        "demo.toast.native": "Finder's own item — not run in this demo",
         "features.badge": "FEATURES",
         "features.title": "Engineered for daily workflow essentials",
         "features.sub": "No bloated toolkits. Perfecting the few things you actually need on macOS right-click.",
@@ -1237,14 +1942,22 @@
         "features.c6.title": "100% Offline & Private",
         "features.c6.desc": "Operates purely on-device without any internet permission or analytics tracking. All settings stay in local App Group container.",
         "install.badge": "GETTING STARTED",
-        "install.title": "Install — pick one",
-        "install.sub": "Easiest: hand it to your agent. Doing it yourself takes three steps.",
+        "install.title": "Install — two ways",
+        "install.sub": "Easiest: hand it to your agent. Doing it yourself takes just three steps.",
+        "install.way1": "Option 1: Hand it to your agent",
+        "install.way2": "Option 2: Install manually (3 steps)",
+        "install.s1.apple": "Download for Apple Silicon",
+        "install.s1.intel": "Intel (x86_64)",
+        "install.s1.all": "All releases",
+        "download.title": "Ready? Download Right+",
+        "download.sub": "Free download for macOS 15.0+, on both Apple Silicon and Intel Macs.",
         "install.s1.title": "Download & move to Applications",
         "install.s1.desc": "Download the zip archive for your architecture from Releases, unpack it, and drag RightPlus.app to your Applications folder.",
         "install.s2.title": "Bypass Gatekeeper (First launch only)",
-        "install.s2.desc": "RightPlus is a personal open-source project without Apple's $99/year notarization, so macOS can't verify the developer. Run this once in Terminal — or build from source on GitHub if you prefer:",
+        "install.s2.desc": "RightPlus is a personal project without Apple's $99/year notarization, so macOS can't verify the developer. Run this once in Terminal:",
         "install.agent.title": "Hand it to your agent (recommended)",
         "install.agent.desc": "Send this to your AI agent (Claude Code / Codex / Cursor) and let it install for you:",
+        "install.agent.prompt": "Install RightPlus for me (a macOS Finder right-click extension): download the latest release zip for my Mac's architecture from https://github.com/jixiaoyong/RightPlus-App/releases, unzip it, move RightPlus.app to /Applications, run xattr -cr /Applications/RightPlus.app to remove the quarantine flag, then remind me to enable RightPlus under System Settings → Privacy & Security → Extensions → Finder Extensions. Tell me the version number when you're done.",
         "install.agent.copyBtn": "Copy prompt",
         "install.copyBtn": "Copy Command",
         "install.copySuccess": "Copied!",
@@ -1253,31 +1966,52 @@
         "faq.badge": "FAQ",
         "faq.title": "Frequently Asked Questions",
         "faq.sub": "Have questions about setup or configuration? We've got answers.",
+        "faq.q0": "What is RightPlus?",
+        "faq.a0": "RightPlus (Right+) is a free Finder context menu extension for macOS. It lets you create common files, open items with chosen apps, copy paths and filenames, and open Terminal in the current folder, right from Finder's right-click menu. Native Swift, zero telemetry, fully offline.",
+        "faq.q6": "Which macOS versions and Macs are supported?",
+        "faq.a6": "macOS 15.0 or later. Separate builds are provided for Apple Silicon (M-series) and Intel Macs — pick the one for your architecture on the Releases page.",
+        "faq.q7": "How is it different from paid alternatives?",
+        "faq.a7": "Similar tools charge about $2.49–$19.99 per year. RightPlus is free, with no network access and no analytics. It focuses on the few right-click tasks you use most rather than trying to do everything.",
+        "faq.q8": "How do I install it?",
+        "faq.a8": "Download the zip for your architecture from GitHub Releases, unzip it, move RightPlus.app to Applications, run xattr -cr /Applications/RightPlus.app once in Terminal, then enable Right+ under System Settings → Privacy & Security → Extensions → Finder Extensions.",
         "faq.q1": "Why didn't the menu appear immediately after enabling the extension?",
         "faq.a1": "macOS Finder host caches extension state aggressively. Simply run `killall Finder` in Terminal to restart Finder and load the extension.",
         "faq.q2": "Does Right+ consume CPU or RAM in background?",
-        "faq.a2": "Not at all. The extension runs on-demand within Finder only when context menu opens. Memory footprint is strictly under 15MB.",
+        "faq.a2": "Not at all. The extension runs on-demand within Finder only when context menu opens. Memory footprint is typically under 15MB.",
         "faq.q3": "Where can I report bugs or suggest new templates?",
-        "faq.a3": "Feel free to open an issue or start a discussion on our official GitHub Issues page anytime.",
+        "faq.a3": "Feel free to open an issue or start a discussion on <a href=\"https://github.com/jixiaoyong/RightPlus-App/issues\" target=\"_blank\">GitHub Issues</a> anytime — we'll maintain and respond as soon as we can.",
         "faq.q4": "Why is it free?",
-        "faq.a4": "Personal project, used daily by its author. Issues get read; response times aren't guaranteed.",
+        "faq.a4": "Personal project, used daily by its author. Issues get read, and we'll reply as soon as we can.",
         "faq.q5": "Does it collect data?",
-        "faq.a5": "No network, no analytics, no uploads. Settings live only on your Mac, and the source is public.",
-        "footer.builtFor": "Native for macOS 14.0+ · Pure Swift · 100% Offline"
+        "faq.a5": "No network, no analytics, no uploads. Settings live only on your Mac.",
+        "footer.builtFor": "Native for macOS 15.0+ · Pure Swift · 100% Offline"
       }
     };
 
     // Determine current language
-    let currentLang = localStorage.getItem('rightplus_lang');
+    // ?lang=en / ?lang=zh 优先，与 hreflang 声明的地址对应
+    const SITE_URL = 'https://jixiaoyong.github.io/RightPlus-App/';
+    const urlLang = new URLSearchParams(location.search).get('lang');
+    let currentLang = urlLang === 'zh' || urlLang === 'en' ? urlLang : localStorage.getItem('rightplus_lang');
     if (!currentLang) {
       const navLang = navigator.language || navigator.userLanguage || 'en';
       currentLang = navLang.startsWith('zh') ? 'zh' : 'en';
     }
+    // canonical 跟随 URL 本身而非显示语言，保证每个语言地址自指
+    document.querySelector('link[rel="canonical"]').href = urlLang === 'en' ? SITE_URL + '?lang=en' : SITE_URL;
 
     function applyLanguage(lang) {
       currentLang = lang;
       localStorage.setItem('rightplus_lang', lang);
       document.documentElement.lang = lang === 'zh' ? 'zh-CN' : 'en';
+      const t = translations[lang];
+      document.title = t['meta.title'];
+      document.querySelectorAll('meta[name="description"], meta[property="og:description"], meta[name="twitter:description"]')
+        .forEach(m => m.setAttribute('content', t['meta.description']));
+      document.querySelectorAll('meta[property="og:title"], meta[name="twitter:title"]')
+        .forEach(m => m.setAttribute('content', t['meta.title']));
+      document.querySelector('meta[property="og:locale"]').setAttribute('content', lang === 'zh' ? 'zh_CN' : 'en_US');
+      document.querySelector('meta[property="og:locale:alternate"]').setAttribute('content', lang === 'zh' ? 'en_US' : 'zh_CN');
       
       const btnText = document.getElementById('lang-text');
       if (btnText) {
@@ -1287,9 +2021,26 @@
       document.querySelectorAll('[data-i18n]').forEach(el => {
         const key = el.getAttribute('data-i18n');
         if (translations[lang] && translations[lang][key]) {
-          el.innerText = translations[lang][key];
+          if (el.hasAttribute('data-i18n-html')) el.innerHTML = translations[lang][key];
+          else el.innerText = translations[lang][key];
         }
       });
+      // FAQPage 结构化数据与当前可见 FAQ 保持一致
+      document.getElementById('ld-faq').textContent = JSON.stringify({
+        '@context': 'https://schema.org',
+        '@type': 'FAQPage',
+        mainEntity: [...document.querySelectorAll('.faq-item')].map(item => ({
+          '@type': 'Question',
+          name: item.querySelector('.faq-question span').textContent.trim(),
+          acceptedAnswer: { '@type': 'Answer', text: item.querySelector('.faq-answer').textContent.trim() }
+        }))
+      });
+      renderFinderDemo();
+      // 重建网格后旧菜单已失效，播放中切语言则从头重播
+      if (demoAuto.playing) {
+        demoAutoStop();
+        demoAutoSchedule(800);
+      }
     }
 
     // Language Toggle Event
@@ -1377,6 +2128,571 @@
         item.classList.toggle('active');
       });
     });
+
+    // ==========================================================================
+    // 访达右键菜单交互演示：菜单结构与 RightPlus 扩展（FinderSyncMain.menu）保持一致，
+    // Right+ 项并入访达原生菜单、项与项之间不加分隔线
+    // ==========================================================================
+    const DEMO_BASE = '/Users/you/Documents/Project';
+    const DEMO_NEW_KINDS = ['folder', 'txt', 'md', 'json', 'csv', 'sh', 'env', 'docx', 'xlsx', 'pptx', 'pages', 'numbers', 'key', 'clipboardText', 'clipboardImage'];
+    const DEMO_PINNED_KIND = 'md';
+    const DEMO_APPS = {
+      vscode: { name: 'Visual Studio Code', short: 'VS Code', color: '#1f8ad2', glyph: 'VS' },
+      typora: { name: 'Typora', color: '#3d3d3d', glyph: 'T' },
+      sublime: { name: 'Sublime Text', color: '#ff9800', glyph: 'S' },
+      cursor: { name: 'Cursor', color: '#111111', glyph: 'C' },
+      textedit: { name: 'TextEdit', color: '#8e8e93', glyph: 'Aa' },
+      pages: { name: 'Pages', color: '#f39c12', glyph: 'P' },
+      word: { name: 'Microsoft Word', color: '#2b579a', glyph: 'W' },
+      preview: { name: '预览', nameEn: 'Preview', color: '#4a90e2', glyph: 'Pv' },
+      pixelmator: { name: 'Pixelmator Pro', color: '#7b61ff', glyph: 'Px' },
+      iterm: { name: 'iTerm', color: '#1b1b1b', glyph: '$_' }
+    };
+    const DEMO_EXT_COLORS = {
+      md: '#16a34a', txt: '#64748b', json: '#a16207', csv: '#15803d', sh: '#111827', env: '#7c3aed',
+      docx: '#2b579a', xlsx: '#1d7044', pptx: '#c43e1c', pages: '#f39c12', numbers: '#2fa84f', key: '#1f8ad2', png: '#0ea5e9'
+    };
+
+    const DEMO_INITIAL_FILES = [
+      { name: 'Design', kind: 'folder' },
+      { name: 'README.md', kind: 'md' },
+      { name: 'report.docx', kind: 'docx' },
+      { name: 'cover.png', kind: 'png' },
+      { name: 'deploy.sh', kind: 'sh' }
+    ];
+    let demoFiles = DEMO_INITIAL_FILES.slice();
+    let demoSelected = new Set();
+    let demoMenus = [];
+    let demoToastTimer = null;
+    let demoBornName = null;
+    let demoLastPointer = 'mouse';
+    let demoHintSeen = false;
+    // 自动播放状态：run 每次启动/中断都递增，异步步骤据此判断自己是否已过期
+    const DEMO_IDLE_MS = 7000;
+    const demoAuto = { run: 0, playing: false, acting: false, inView: false, timers: new Set(), idleTimer: null, lastInteract: 0 };
+
+    function dt(key) {
+      return (translations[currentLang] && translations[currentLang][key]) || key;
+    }
+
+    function fmt(str, ...args) {
+      let i = 0;
+      return str.replace(/%[sd]/g, () => String(args[i++]));
+    }
+
+    function extOf(name, kind) {
+      if (kind === 'folder') return '';
+      const dot = name.lastIndexOf('.');
+      return dot > 0 ? name.slice(dot + 1).toLowerCase() : '';
+    }
+
+    function fileIconSVG(kind, ext, size) {
+      if (kind === 'folder') {
+        return `<svg width="${size}" height="${size}" viewBox="0 0 64 64"><path d="M4 14a3 3 0 0 1 3-3h17l5 5h28a3 3 0 0 1 3 3v6H4z" fill="#3f9cf5"/><path d="M4 22h56v28a3 3 0 0 1-3 3H7a3 3 0 0 1-3-3z" fill="#6cb7fb"/></svg>`;
+      }
+      const color = DEMO_EXT_COLORS[ext] || '#64748b';
+      const body = ext === 'png'
+        ? `<rect x="19" y="24" width="28" height="20" rx="2" fill="#dbeafe"/><circle cx="26" cy="30" r="3" fill="#f59e0b"/><path d="M19 44l9-10 6 6 4-4 9 8z" fill="#22a06b"/>`
+        : `<rect x="18" y="42" width="30" height="12" rx="2" fill="${color}"/><text x="33" y="51" font-size="8" font-weight="700" fill="#fff" text-anchor="middle" font-family="-apple-system, sans-serif">${ext.toUpperCase().slice(0, 4)}</text>`;
+      return `<svg width="${size}" height="${size}" viewBox="0 0 64 64"><path d="M14 4h26l12 12v44H14z" fill="#fff" stroke="#c7c7cc" stroke-width="1.5"/><path d="M40 4v12h12" fill="#ececf0" stroke="#c7c7cc" stroke-width="1.5"/>${body}</svg>`;
+    }
+
+    function newKindIcon(kind) {
+      if (kind === 'folder') return fileIconSVG('folder', '', 16);
+      const ext = kind === 'clipboardText' ? 'txt' : kind === 'clipboardImage' ? 'png' : kind;
+      return fileIconSVG('file', ext, 16);
+    }
+
+    function appIconHTML(app) {
+      return `<span style="width:16px;height:16px;border-radius:4px;background:${app.color};color:#fff;font-size:${app.glyph.length > 1 ? 7 : 9}px;font-weight:700;display:flex;align-items:center;justify-content:center;font-family:-apple-system,sans-serif;">${app.glyph}</span>`;
+    }
+
+    const SYMBOLS = {
+      copyPath: '<svg width="15" height="15" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.3"><rect x="5.5" y="5.5" width="8" height="9" rx="1.5"/><path d="M3.5 10.5h-1a1 1 0 0 1-1-1v-7a1 1 0 0 1 1-1h6a1 1 0 0 1 1 1v1"/></svg>',
+      copyFilename: '<svg width="15" height="15" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.3"><path d="M3.5 1.5h6l3 3v10h-9z"/><path d="M5.5 7.5h5M5.5 10h5M5.5 12.5h3"/></svg>',
+      terminal: '<svg width="15" height="15" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.3"><rect x="1.5" y="2.5" width="13" height="11" rx="2"/><path d="M4.5 6.5l2 1.5-2 1.5M8 10h3.5"/></svg>'
+    };
+
+    function appName(app) {
+      return currentLang === 'en' && app.nameEn ? app.nameEn : (app.short || app.name);
+    }
+
+    // 智能过滤：打开方式子菜单仅列出能打开当前目标的应用
+    function appsFor(target) {
+      if (!target || target.kind === 'folder') return ['sublime', 'cursor', 'iterm'];
+      const ext = extOf(target.name, target.kind);
+      if (ext === 'md') return ['typora', 'sublime', 'cursor', 'textedit'];
+      if (ext === 'docx') return ['pages', 'word', 'textedit'];
+      if (ext === 'png') return ['preview', 'pixelmator'];
+      return ['sublime', 'cursor', 'textedit'];
+    }
+
+    function renderFinderDemo() {
+      const grid = document.getElementById('finder-grid');
+      if (!grid) return;
+      closeDemoMenus();
+      grid.innerHTML = '';
+      demoFiles.forEach(f => {
+        const el = document.createElement('div');
+        el.className = 'finder-item' + (demoSelected.has(f.name) ? ' sel' : '') + (f.name === demoBornName ? ' born' : '');
+        el.dataset.name = f.name;
+        el.innerHTML = `<div class="ficon">${fileIconSVG(f.kind, extOf(f.name, f.kind), 58)}</div>`;
+        const label = document.createElement('div');
+        label.className = 'fname';
+        label.textContent = f.name;
+        el.appendChild(label);
+        grid.appendChild(el);
+      });
+      demoBornName = null;
+      document.getElementById('finder-path').textContent = dt('demo.path');
+    }
+
+    function selectedFiles() {
+      return demoFiles.filter(f => demoSelected.has(f.name));
+    }
+
+    function nameLabel(sel) {
+      return sel.length === 1 ? sel[0].name : fmt(dt('demo.n.multi'), sel.length);
+    }
+
+    function quoted(key, sel) {
+      return sel.length === 1 ? fmt(dt(key), sel[0].name) : fmt(dt(key).replace(/[“"]%s[”"]/, '%s'), nameLabel(sel));
+    }
+
+    function nativeRow(label, opts = {}) {
+      return { label, native: true, submenu: opts.chev ? [] : null };
+    }
+
+    // Right+ 的菜单项（与扩展的构建顺序一致：钉选新建 → 钉选应用 → 新建文件 › → 打开方式 › → 动作项）
+    function rightPlusRows(sel) {
+      const target = sel.find(f => f.kind !== 'folder') || (sel.length ? sel[0] : null);
+      const vscode = DEMO_APPS.vscode;
+      const newSub = DEMO_NEW_KINDS.filter(k => k !== DEMO_PINNED_KIND).map(k => ({
+        label: dt('demo.item.' + k), icon: newKindIcon(k), rp: true, action: () => demoNewFile(k)
+      }));
+      const appSub = [{ label: dt('demo.smartHint'), disabled: true, rp: true }].concat(
+        appsFor(target).map(id => ({
+          label: fmt(dt('demo.openWith'), appName(DEMO_APPS[id])), icon: appIconHTML(DEMO_APPS[id]), rp: true,
+          action: (e) => demoOpenWith(DEMO_APPS[id], sel, e)
+        }))
+      );
+      return [
+        { label: dt('demo.item.' + DEMO_PINNED_KIND), icon: newKindIcon(DEMO_PINNED_KIND), rp: true, action: () => demoNewFile(DEMO_PINNED_KIND) },
+        { label: fmt(dt('demo.openWith'), appName(vscode)), icon: appIconHTML(vscode), rp: true, action: (e) => demoOpenWith(vscode, sel, e) },
+        { label: dt('demo.menu.new'), rp: true, submenu: newSub },
+        { label: dt('demo.menu.openWith'), rp: true, submenu: appSub },
+        { label: dt('demo.copyPath'), icon: SYMBOLS.copyPath, sym: true, rp: true, action: (e) => demoCopy('path', sel, e) },
+        { label: dt('demo.copyFilename'), icon: SYMBOLS.copyFilename, sym: true, rp: true, action: (e) => demoCopy('filename', sel, e) },
+        { label: dt('demo.openTerminal'), icon: SYMBOLS.terminal, sym: true, rp: true, action: (e) => demoTerminal(sel, e) }
+      ];
+    }
+
+    function buildRootMenu(sel) {
+      if (!sel.length) {
+        return [
+          nativeRow(dt('demo.n.newFolder')),
+          'sep',
+          nativeRow(dt('demo.n.info')),
+          'sep',
+          nativeRow(dt('demo.n.useGroups')),
+          nativeRow(dt('demo.n.sortBy'), { chev: true }),
+          nativeRow(dt('demo.n.viewOptions')),
+          'sep',
+          ...rightPlusRows(sel)
+        ];
+      }
+      const rows = [
+        nativeRow(dt('demo.n.open')),
+        nativeRow(dt('demo.n.openWith'), { chev: true }),
+        'sep',
+        nativeRow(dt('demo.n.trash')),
+        'sep',
+        nativeRow(dt('demo.n.info'))
+      ];
+      if (sel.length === 1) rows.push(nativeRow(dt('demo.n.rename')));
+      rows.push(
+        nativeRow(quoted('demo.n.compress', sel)),
+        nativeRow(dt('demo.n.duplicate')),
+        nativeRow(dt('demo.n.alias')),
+        nativeRow(dt('demo.n.quickLook')),
+        'sep',
+        nativeRow(quoted('demo.n.copy', sel)),
+        nativeRow(dt('demo.n.share')),
+        'sep',
+        'tags',
+        nativeRow(dt('demo.n.tags')),
+        'sep',
+        ...rightPlusRows(sel),
+        'sep',
+        nativeRow(dt('demo.n.quickActions'), { chev: true })
+      );
+      return rows;
+    }
+
+    function closeDemoMenus(fromLevel = 0) {
+      while (demoMenus.length > fromLevel) {
+        demoMenus.pop().remove();
+      }
+      if (demoMenus.length) {
+        demoMenus[demoMenus.length - 1].querySelectorAll('.rp-row.open').forEach(r => r.classList.remove('open'));
+      }
+    }
+
+    function openDemoMenu(rows, x, y, level, anchorRow) {
+      const demo = document.getElementById('finder-demo');
+      closeDemoMenus(level);
+      const menu = document.createElement('div');
+      menu.className = 'rp-menu';
+      let rpGroup = null;
+      rows.forEach(row => {
+        if (!(row.rp && level === 0)) rpGroup = null;
+        if (row === 'sep') {
+          menu.insertAdjacentHTML('beforeend', '<div class="rp-sep"></div>');
+          return;
+        }
+        if (row === 'tags') {
+          menu.insertAdjacentHTML('beforeend', '<div class="rp-tags">' +
+            ['#ff5f57', '#ff9f0a', '#ffd60a', '#32d74b', '#0a84ff', '#bf5af2', '#98989d'].map(c => `<i style="background:${c}"></i>`).join('') + '</div>');
+          return;
+        }
+        const el = document.createElement('div');
+        el.className = 'rp-row' + (row.disabled ? ' disabled' : '');
+        if (row.icon) el.insertAdjacentHTML('beforeend', `<span class="rp-ico${row.sym ? ' rp-sym' : ''}">${row.icon}</span>`);
+        const label = document.createElement('span');
+        label.className = 'rp-label';
+        label.textContent = row.label;
+        el.appendChild(label);
+        if (row.submenu) el.insertAdjacentHTML('beforeend', '<span class="rp-chev">›</span>');
+
+        const openSub = () => {
+          closeDemoMenus(level + 1);
+          if (row.submenu && row.submenu.length) {
+            const mr = menu.getBoundingClientRect();
+            const rr = el.getBoundingClientRect();
+            const dr = demo.getBoundingClientRect();
+            openDemoMenu(row.submenu, mr.right - dr.left - 4, rr.top - dr.top - 5, level + 1, { left: mr.left - dr.left });
+            el.classList.add('open');
+          }
+        };
+        el.addEventListener('mouseenter', openSub);
+        el.addEventListener('click', (e) => {
+          e.stopPropagation();
+          if (row.disabled) return;
+          if (row.submenu) { openSub(); return; }
+          const point = demoPoint(e);
+          closeDemoMenus();
+          if (row.action) row.action(point);
+          else if (row.native) demoToast(dt('demo.toast.native'), '', point);
+        });
+        // 一级菜单里连续的 Right+ 项放进同一个虚线框，子菜单整体都属于 Right+，不再加框
+        if (row.rp && level === 0) {
+          if (!rpGroup) {
+            rpGroup = document.createElement('div');
+            rpGroup.className = 'rp-group';
+            menu.appendChild(rpGroup);
+          }
+          rpGroup.appendChild(el);
+        } else {
+          menu.appendChild(el);
+        }
+      });
+      menu.addEventListener('contextmenu', e => { e.preventDefault(); e.stopPropagation(); });
+      demo.appendChild(menu);
+
+      // 放在可视区域内：右侧放不下时，子菜单翻到父菜单左侧
+      const W = demo.clientWidth, H = demo.clientHeight;
+      const w = menu.offsetWidth, h = menu.offsetHeight;
+      let left = x, top = y;
+      if (left + w > W - 4) left = anchorRow ? anchorRow.left - w + 4 : W - w - 4;
+      if (left < 4) left = Math.max(4, W - w - 4);
+      if (top + h > H - 4) top = Math.max(4, H - h - 4);
+      menu.style.left = left + 'px';
+      menu.style.top = top + 'px';
+      demoMenus.push(menu);
+    }
+
+    function demoPoint(e) {
+      const r = document.getElementById('finder-demo').getBoundingClientRect();
+      return { x: e.clientX - r.left, y: e.clientY - r.top };
+    }
+
+    function demoToast(title, message, point, terminal) {
+      const demo = document.getElementById('finder-demo');
+      demo.querySelectorAll('.rp-toast').forEach(t => t.remove());
+      clearTimeout(demoToastTimer);
+      const toast = document.createElement('div');
+      toast.className = 'rp-toast' + (terminal ? ' term' : '');
+      const text = document.createElement('div');
+      const b = document.createElement('b');
+      b.textContent = title;
+      text.appendChild(b);
+      if (message) {
+        const small = document.createElement('small');
+        small.textContent = message;
+        text.appendChild(small);
+      }
+      toast.appendChild(text);
+      demo.appendChild(toast);
+      const W = demo.clientWidth, H = demo.clientHeight;
+      toast.style.left = Math.min(Math.max(8, point.x + 12), W - toast.offsetWidth - 8) + 'px';
+      toast.style.top = Math.min(Math.max(8, point.y + 12), H - toast.offsetHeight - 8) + 'px';
+      demoToastTimer = setTimeout(() => toast.remove(), 2400);
+    }
+
+    function shortPath(p) {
+      return p.replace('/Users/you', '~');
+    }
+
+    function demoTargets(sel) {
+      return sel.length ? sel.map(f => DEMO_BASE + '/' + f.name) : [DEMO_BASE];
+    }
+
+    function demoCopy(type, sel, point) {
+      const paths = demoTargets(sel);
+      const names = paths.map(p => p.split('/').pop());
+      const text = (type === 'path' ? paths : names).join('\n');
+      // 自动播放触发的拷贝不写用户剪贴板
+      if (navigator.clipboard && !demoAuto.acting) navigator.clipboard.writeText(text).catch(() => {});
+      let title, message;
+      if (paths.length === 1) {
+        title = dt(type === 'path' ? 'demo.toast.path' : 'demo.toast.filename');
+        message = type === 'path' ? shortPath(paths[0]) : names[0];
+      } else {
+        title = fmt(dt(type === 'path' ? 'demo.toast.paths' : 'demo.toast.filenames'), paths.length);
+        message = fmt(dt('demo.toast.summary'), type === 'path' ? shortPath(paths[0]) : names[0], paths.length);
+      }
+      demoToast(title, message, point);
+    }
+
+    function demoOpenWith(app, sel, point) {
+      const paths = demoTargets(sel);
+      demoToast(fmt(dt('demo.toast.opened'), appName(app)), paths.map(shortPath).join('\n'), point);
+    }
+
+    function demoTerminal(sel, point) {
+      // 选中文件时进入其所在目录，选中文件夹时进入该文件夹
+      const first = sel[0];
+      const dir = first && first.kind === 'folder' ? DEMO_BASE + '/' + first.name : DEMO_BASE;
+      const prompt = shortPath(dir).split('/').pop();
+      demoToast('Last login: ttys001', `you@MacBook ${prompt} % pwd\n${dir}`, point, true);
+    }
+
+    // 同名自动递增：未命名.md → 未命名 2.md → 未命名 3.md
+    function demoNewFile(kind) {
+      const ext = kind === 'folder' ? '' : kind === 'clipboardText' ? 'txt' : kind === 'clipboardImage' ? 'png' : kind;
+      const base = dt('demo.untitled');
+      const suffix = ext ? '.' + ext : '';
+      const existing = new Set(demoFiles.map(f => f.name.toLowerCase()));
+      let name = base + suffix;
+      for (let i = 2; existing.has(name.toLowerCase()); i++) name = `${base} ${i}${suffix}`;
+      demoFiles.push({ name, kind: kind === 'folder' ? 'folder' : (ext === 'png' ? 'png' : ext) });
+      if (demoFiles.length > 15) demoFiles.splice(5, 1);
+      demoSelected = new Set([name]);
+      demoBornName = name;
+      renderFinderDemo();
+    }
+
+    function demoHit(e) {
+      const item = e.target.closest('.finder-item');
+      return item ? item.dataset.name : null;
+    }
+
+    function demoContext(e) {
+      const name = demoHit(e);
+      if (name && !demoSelected.has(name)) demoSelected = new Set([name]);
+      if (!name) demoSelected = new Set();
+      renderFinderDemo();
+      const p = demoPoint(e);
+      openDemoMenu(buildRootMenu(selectedFiles()), p.x, p.y, 0);
+      if (!demoAuto.acting) demoHintSeen = true;
+      updateDemoHint();
+    }
+
+    // 提示气泡：自动播放时隐藏，交给用户后显示，用户首次打开菜单后不再显示
+    function updateDemoHint() {
+      const hint = document.getElementById('finder-hint');
+      if (hint) hint.style.opacity = !demoAuto.playing && !demoHintSeen ? '1' : '0';
+    }
+
+    // ---------- 自动播放：用假指针派发事件，复用现有菜单与动作逻辑 ----------
+    function demoAutoSchedule(delay) {
+      clearTimeout(demoAuto.idleTimer);
+      demoAuto.idleTimer = setTimeout(demoAutoStart, delay);
+    }
+
+    function demoAutoStart() {
+      if (demoAuto.playing || !demoAuto.inView) return;
+      if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+      // 用户留着菜单时不抢控制权，稍后再检查
+      if (demoMenus.length) { demoAutoSchedule(1500); return; }
+      demoAuto.playing = true;
+      updateDemoHint();
+      demoAutoPlay(++demoAuto.run);
+    }
+
+    function demoAutoStop() {
+      demoAuto.run++;
+      demoAuto.playing = false;
+      demoAuto.timers.forEach(clearTimeout);
+      demoAuto.timers.clear();
+      const cursor = document.getElementById('demo-cursor');
+      if (cursor) cursor.classList.remove('on', 'press');
+      document.querySelectorAll('#finder-demo .rp-row.hover').forEach(r => r.classList.remove('hover'));
+      updateDemoHint();
+    }
+
+    function demoUserInteract() {
+      if (demoAuto.acting) return;
+      demoAuto.lastInteract = Date.now();
+      if (demoAuto.playing) {
+        demoAutoStop();
+        closeDemoMenus();
+      }
+      if (demoAuto.inView) demoAutoSchedule(DEMO_IDLE_MS);
+    }
+
+    async function demoAutoPlay(id) {
+      const demo = document.getElementById('finder-demo');
+      const cursor = document.getElementById('demo-cursor');
+      let cx = 0, cy = 0;
+      // 等待结束时返回本轮是否仍有效；被中断的轮次计时器已清掉，Promise 不再继续
+      const wait = ms => new Promise(resolve => {
+        const t = setTimeout(() => { demoAuto.timers.delete(t); resolve(id === demoAuto.run); }, ms);
+        demoAuto.timers.add(t);
+      });
+      const pos = (el, fx = 0.5, fy = 0.5) => {
+        const r = el.getBoundingClientRect(), d = demo.getBoundingClientRect();
+        return { x: r.left - d.left + r.width * fx, y: r.top - d.top + r.height * fy };
+      };
+      const moveTo = (p, ms = 700) => {
+        cx = p.x; cy = p.y;
+        cursor.style.transitionDuration = ms + 'ms, 250ms';
+        cursor.style.transform = `translate(${cx - 2}px, ${cy - 2}px)`;
+        return wait(ms + 120);
+      };
+      const fire = (el, type) => {
+        const d = demo.getBoundingClientRect();
+        demoAuto.acting = true;
+        try {
+          el.dispatchEvent(new MouseEvent(type, {
+            bubbles: type !== 'mouseenter', cancelable: true,
+            clientX: d.left + cx, clientY: d.top + cy, button: type === 'contextmenu' ? 2 : 0
+          }));
+        } finally {
+          demoAuto.acting = false;
+        }
+      };
+      const press = async (el, type) => {
+        cursor.classList.add('press');
+        if (!await wait(140)) return false;
+        cursor.classList.remove('press');
+        fire(el, type);
+        return true;
+      };
+      const hover = el => {
+        demo.querySelectorAll('.rp-row.hover').forEach(r => r.classList.remove('hover'));
+        el.classList.add('hover');
+        fire(el, 'mouseenter');
+      };
+      const row = (level, label) => {
+        const menu = demoMenus[level];
+        return menu ? [...menu.querySelectorAll('.rp-row')].find(r => r.querySelector('.rp-label').textContent === label) : null;
+      };
+      const item = name => demo.querySelector(`.finder-item[data-name="${CSS.escape(name)}"] .ficon`);
+      // 找不到目标（如布局变化）时放弃本轮，稍后从头再来
+      const abort = () => {
+        if (id !== demoAuto.run) return;
+        demoAutoStop();
+        closeDemoMenus();
+        demoAutoSchedule(1500);
+      };
+      const hoverRow = async (level, label, ms) => {
+        const el = row(level, label);
+        if (!el) { abort(); return null; }
+        if (!await moveTo(pos(el, 0.32), ms)) return null;
+        hover(el);
+        return el;
+      };
+
+      while (id === demoAuto.run) {
+        demoFiles = DEMO_INITIAL_FILES.slice();
+        demoSelected = new Set();
+        renderFinderDemo();
+        cursor.classList.remove('press');
+        moveTo({ x: demo.clientWidth * 0.78, y: demo.clientHeight * 0.72 }, 0);
+        cursor.classList.add('on');
+        if (!await wait(700)) return;
+
+        // 右键 README.md → 悬停「新建文件」展开子菜单 → 回到钉选的 Markdown 点击
+        const readme = item('README.md');
+        if (!readme) return abort();
+        if (!await moveTo(pos(readme))) return;
+        if (!await wait(300) || !await press(readme, 'contextmenu') || !await wait(900)) return;
+        if (!await hoverRow(0, dt('demo.menu.new')) || !await wait(1400)) return;
+        if (!await hoverRow(0, fmt(dt('demo.openWith'), appName(DEMO_APPS.vscode)), 350) || !await wait(250)) return;
+        let el = await hoverRow(0, dt('demo.item.' + DEMO_PINNED_KIND), 350);
+        if (!el || !await wait(600) || !await press(el, 'click') || !await wait(1500)) return;
+
+        // 右键新建出的文件 → 拷贝路径
+        const born = item([...demoSelected][0] || '');
+        if (!born) return abort();
+        if (!await moveTo(pos(born)) || !await wait(300) || !await press(born, 'contextmenu') || !await wait(900)) return;
+        el = await hoverRow(0, dt('demo.copyPath'), 800);
+        if (!el || !await wait(600) || !await press(el, 'click') || !await wait(2300)) return;
+
+        // 右键空白处 → 在终端中打开
+        const grid = document.getElementById('finder-grid');
+        if (!await moveTo(pos(grid, 0.6, 0.62)) || !await wait(300) || !await press(grid, 'contextmenu') || !await wait(900)) return;
+        el = await hoverRow(0, dt('demo.openTerminal'), 600);
+        if (!el || !await wait(600) || !await press(el, 'click') || !await wait(2800)) return;
+
+        cursor.classList.remove('on');
+        if (!await wait(900)) return;
+      }
+    }
+
+    (function initFinderDemo() {
+      const demo = document.getElementById('finder-demo');
+      if (!demo) return;
+      // 捕获阶段先交还控制权，再让用户的操作照常走后续逻辑
+      ['pointermove', 'pointerdown', 'click', 'contextmenu', 'touchstart', 'wheel'].forEach(type => {
+        demo.addEventListener(type, demoUserInteract, { capture: true, passive: type === 'touchstart' || type === 'wheel' });
+      });
+      if ('IntersectionObserver' in window) {
+        new IntersectionObserver(entries => {
+          demoAuto.inView = entries[entries.length - 1].isIntersecting;
+          if (demoAuto.inView) {
+            demoAutoSchedule(Math.max(600, DEMO_IDLE_MS - (Date.now() - demoAuto.lastInteract)));
+          } else {
+            clearTimeout(demoAuto.idleTimer);
+            if (demoAuto.playing) { demoAutoStop(); closeDemoMenus(); }
+          }
+        }, { threshold: 0.4 }).observe(demo);
+      }
+      demo.addEventListener('pointerdown', e => { demoLastPointer = e.pointerType; });
+      demo.addEventListener('contextmenu', e => {
+        e.preventDefault();
+        demoContext(e);
+      });
+      demo.addEventListener('click', e => {
+        if (e.target.closest('.rp-menu')) return;
+        // 触屏没有右键：轻点即弹出菜单
+        if (demoLastPointer === 'touch') { demoContext(e); return; }
+        closeDemoMenus();
+        const name = demoHit(e);
+        if (!name) demoSelected = new Set();
+        else if (e.metaKey || e.shiftKey) {
+          demoSelected.has(name) ? demoSelected.delete(name) : demoSelected.add(name);
+        } else demoSelected = new Set([name]);
+        renderFinderDemo();
+      });
+      document.addEventListener('click', e => {
+        if (!demo.contains(e.target)) closeDemoMenus();
+      });
+      document.addEventListener('keydown', e => {
+        if (e.key === 'Escape') closeDemoMenus();
+      });
+    })();
 
     // Initialize Page State
     applyLanguage(currentLang);

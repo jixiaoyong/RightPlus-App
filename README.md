@@ -5,7 +5,10 @@
 </p>
 
 <p align="center">
-  <b>Lightweight, native, and efficient Finder context menu enhancement for macOS.</b>
+  <b>Finder has no cut-and-paste. Right+ brings it back — plus new files, pinned apps, and copy path, right in the context menu.</b>
+</p>
+<p align="center">
+  Free, zero telemetry. Native Swift, macOS 15.0+.
 </p>
 
 <p align="center">
@@ -21,10 +24,11 @@
 
 ## Overview
 
-**Right+** is a minimalist and high-performance macOS Finder context menu extension built natively with Swift and Apple's `FIFinderSync` framework. It requires no heavy background services and maintains a negligible memory footprint.
+**Right+** is a minimalist, high-performance Finder context menu extension for macOS, built natively with Swift and Apple's `FIFinderSync` framework. It adds the pieces Finder is missing — cut/paste, new files, pinned apps — with no heavy background services and negligible memory footprint.
 
 ### Key Highlights
 
+- **Cut / Paste Here, Windows-style**: Cut only records your selection — files are never touched until you paste, so quitting or crashing in between loses nothing. Cut items get a scissors badge, paste never overwrites (name clashes auto-rename Finder-style), and cross-volume paste verifies the copy before removing the source.
 - **Quick File Creation**: Create common file types instantly in any folder, including Markdown (`.md`), Word (`.docx`), Excel (`.xlsx`), PowerPoint (`.pptx`), Plain Text (`.txt`), Shell Script (`.sh`), and Python (`.py`). Automatically handles filename collision with incremented numbering.
 - **Application Shortcuts**: Pin your high-frequency tools (VS Code, Sublime Text, Typora, Xcode, etc.) to the context menu, complete with real-time app search and category filtering.
 - **Copy Path / Filename with Multi-Screen HUD**: Copy POSIX paths or filenames with one click. Displays a floating ultra-thin material HUD capsule at the bottom of the active monitor with smart path truncation and subtle audio feedback.

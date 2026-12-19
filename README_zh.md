@@ -5,7 +5,10 @@
 </p>
 
 <p align="center">
-  <b>极轻、原生、高效的 macOS 访达 (Finder) 右键增强扩展工具</b>
+  <b>Mac 不能剪切文件？Right+ 把它带回来了——还有新建文件、钉选应用、复制路径，全在右键菜单里。</b>
+</p>
+<p align="center">
+  免费、零遥测。原生 Swift，macOS 15.0+。
 </p>
 
 <p align="center">
@@ -21,10 +24,11 @@
 
 ## 简介
 
-**Right+** 是一款专为 macOS 设计的极简原生 Finder 右键菜单扩展利器。它基于 Apple 原生 `FIFinderSync` 框架用 Swift 编写，无冗余常驻服务，内存占用低至微乎其微。
+**Right+** 是一款极简原生的 macOS Finder 右键菜单扩展，基于 Swift 与 Apple 原生 `FIFinderSync` 框架。它把 Finder 缺失的功能补回来——剪切/粘贴、新建文件、钉选应用——无冗余常驻服务，内存占用极低。
 
 ### 核心亮点
 
+- **Windows 式剪切 / 粘贴到这里**：剪切只记账不动文件，粘贴时才真正移动，中途退出或崩溃也不会丢数据。已剪切项目带剪刀徽章，粘贴绝不覆盖同名文件（自动改名），跨盘粘贴先校验复制结果再删除源文件。
 - **常用文件快速新建**：支持快速新建 Markdown (`.md`)、Word (`.docx`)、Excel (`.xlsx`)、PPT (`.pptx`)、纯文本 (`.txt`)、Shell (`.sh`)、Python (`.py`) 等文件；支持自定义模版，同名自动递增命名，安全不覆盖。
 - **常用应用快速唤起**：将日常必备的高频编辑器（VS Code、Sublime Text、Typora、Xcode 等）固定在右键，支持应用实时搜索与分类筛选。
 - **多选批量复制路径 / 文件名**：一键提取所选文件的绝对 POSIX 路径或文件名，复制时在当前鼠标屏幕中央底部弹出超薄毛玻璃（`.ultraThinMaterial`）HUD 胶囊提示，带路径智能折叠与轻柔音效。

@@ -1,11 +1,12 @@
 # Right+ (RightPlus)
 
-> RightPlus is a free Finder context menu extension for macOS 15.0+. It adds common actions to Finder's right-click menu: create new files, open items with chosen apps, copy paths and filenames, and open Terminal in the current folder. Native Swift, zero telemetry, fully offline.
+> RightPlus is a free Finder context menu extension for macOS 15.0+. It adds common actions to Finder's right-click menu: cut and paste files Windows-style, create new files, open items with chosen apps, copy paths and filenames, and open Terminal in the current folder. Native Swift, zero telemetry, fully offline.
 
 RightPlus（Right+）是一款免费的 macOS 访达右键菜单扩展，支持 macOS 15.0+。纯 Swift 原生，零遥测，完全离线。
 
 ## Features
 
+- Cut / Paste Here, Windows-style: cut only records the selection and files move only on paste, with a scissors badge, no-overwrite auto-renaming, and verified cross-volume moves.
 - Create common files from the right-click menu: Markdown, Word, Excel, PowerPoint, plain text, Shell, Python and more; custom templates; duplicate names are auto-incremented instead of overwritten.
 - Pin frequently used apps (e.g. VS Code, Sublime Text, Typora) to the menu; the "Open With" list only shows apps that can open the current item.
 - Copy the full POSIX path or filename of selected items; multiple selections are copied one per line.
